@@ -1,3 +1,5 @@
+
+
 NeuralText - 🚧 WORK IN PROGRESS 🚧
 ================
 
@@ -14,6 +16,8 @@ here: https://twitter.com/xariusrke/status/1621403313651728386
 ### The Dataset
 
 ![image.png](index_files/figure-commonmark/e0997627-1-image.png)
+
+The default configuration file is `configs/default.yaml`.
 
 ### TODO
 
